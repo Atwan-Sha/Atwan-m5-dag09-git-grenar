@@ -53,7 +53,9 @@ Jag skrev in en ny öppettid för helger och löste/committade mergen på det s�
 
 ## 4. Ångra
 Vad är skillnaden mellan `git restore`, `git revert` och `git reset`? Vilken är säkrast när ändringen redan är pushad?
-
+Git restore tar bort ändringar innan commit, revert går tillbaka till gammal commit (men bevarar historiken med ny commit). 
+Reset går tillbaka till tidigare commit men uncommittar/kastar alla ändringar, testade det nu och lärde mig den hårda vägen efter att ha kört reset --hard samtidigt som jag skrev detta xD
+Om ändringen är pushad är det säkrast med git revert (hash) och push igen, vilket täcker för oavsiktligt dubbel-fel.
 
 ## 5. Pull request
 Länk till din pull request (på ditt eget repo):
