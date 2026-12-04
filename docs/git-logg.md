@@ -57,6 +57,10 @@ Git restore tar bort ändringar innan commit, revert går tillbaka till gammal c
 Reset går tillbaka till tidigare commit men uncommittar/kastar alla ändringar, testade det nu och lärde mig den hårda vägen efter att ha kört reset --hard samtidigt som jag skrev detta xD
 Om ändringen är pushad är det säkrast med git revert (hash) och push igen, vilket täcker för oavsiktligt dubbel-fel.
 
+# Förklara varför man aldrig ska committa en `.env`:
+.env innehåller systemspecifik och känslig data som API-nycklar, committar man dessa syns de för alla,
+vilket är big no-no för säkerhet och för att andra inte ska få problem med deras lokala configs.
+
 ## 5. Pull request
 Länk till din pull request (på ditt eget repo):
 
