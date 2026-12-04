@@ -46,10 +46,11 @@ Röda dagar: stängt
 ```
 
 Fråga: Vad betyder `<<<<<<< HEAD`, `=======` och `>>>>>>> grennamn`?
-
+HEAD pekar på main eller branchen med senaste commit som man står i: i det här fallet jämförs senaste committen i main (HEAD) med ändringen i den andra branchen. '=======' separerar de två ändringarna så man
+kan jämföra direkt.
 
 Hur löste du den, och varför blev det så?
-
+Jag skrev in en ny öppettid för helger och löste/committade mergen på det sättet.
 
 ## 4. Ångra
 Vad är skillnaden mellan `git restore`, `git revert` och `git reset`? Vilken är säkrast när ändringen redan är pushad?
