@@ -57,7 +57,7 @@ Git restore tar bort ändringar innan commit, revert går tillbaka till gammal c
 Reset går tillbaka till tidigare commit men uncommittar/kastar alla ändringar, testade det nu och lärde mig den hårda vägen efter att ha kört reset --hard samtidigt som jag skrev detta xD
 Om ändringen är pushad är det säkrast med git revert (hash) och push igen, vilket täcker för oavsiktligt dubbel-fel.
 
-# Förklara varför man aldrig ska committa en `.env`:
+## Förklara varför man aldrig ska committa en `.env`:
 .env innehåller systemspecifik och känslig data som API-nycklar, committar man dessa syns de för alla,
 vilket är big no-no för säkerhet och för att andra inte ska få problem med deras lokala configs.
 
@@ -67,4 +67,5 @@ https://github.com/Atwan-Sha/Atwan-m5-dag09-git-grenar/pull/1
 
 ## 6. Reflektion
 Vad är det värsta som kan hända om man kör `git push --force` på en gren som andra använder?
+Man skriver över andras arbete och historik utan att det går att återställa.
 
